@@ -1,0 +1,39 @@
+MeghanaAI/
+│
+├── app/
+│   ├── brain/
+│   │   ├── brain.py
+│   │   ├── prompt.py
+│   │   ├── history.py
+│   │   └── loader.py
+│   │
+│   ├── memory/
+│   │   ├── short_memory.py
+│   │   ├── long_memory.py
+│   │   └── database.py
+│   │
+│   ├── tools/
+│   │   ├── calculator.py
+│   │   ├── file_manager.py
+│   │   ├── browser.py
+│   │   └── scheduler.py
+│   │
+│   ├── personality/
+│   │   └── personality.json
+│   │
+│   └── core/
+│       ├── config.py
+│       ├── logger.py
+│       └── utils.py
+│
+├── models/
+│
+├── data/
+│
+├── logs/
+│
+├── tests/
+│
+├── main.py
+│
+└── requirements.txt

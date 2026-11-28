@@ -1,0 +1,11 @@
+             Vennela Engine
+                   │
+        ┌──────────┼──────────┐
+        │          │          │
+      Brain     Memory     Tools
+        │          │          │
+        └──────────┼──────────┘
+                   │
+              Conversation
+                   │
+                 Response

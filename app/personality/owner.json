@@ -1,0 +1,23 @@
+{
+    "name": "Kranthi Kumar",
+    "preferred_name": "Kranthi",
+    "role": "Owner",
+    "language": "English",
+
+    "occupation": "Systems Engineer",
+
+    "interests": [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Robotics",
+        "Mechanical Engineering",
+        "Software Engineering"
+    ],
+
+    "goals": [
+        "Build a world-class personal AI assistant.",
+        "Learn AI from first principles.",
+        "Build my own language model.",
+        "Improve software engineering skills."
+    ]
+}
